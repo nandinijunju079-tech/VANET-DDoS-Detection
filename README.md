@@ -1,5 +1,11 @@
-
 # Explainable AI-Based DoS Detection and Mitigation in VANETs
+
+## Live Project Dashboard
+
+<https://vanet-ddos-detection.streamlit.app/>
+
+**GitHub Repository:**  
+<https://github.com/nandinijunju079-tech/VANET-DDoS-Detection>
 
 ## 1. Project Overview
 
